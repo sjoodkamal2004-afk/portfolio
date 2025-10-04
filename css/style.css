@@ -1,0 +1,254 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+    
+}
+body{
+    background-color: #F2EDE4;
+   
+}
+
+html {
+    scroll-behavior: smooth;
+  } 
+nav{
+    width:100%;
+    
+}
+nav img{
+    height: 120px;
+    width: 120px;
+    margin-left: 100px;
+   
+}
+nav .navbar{
+    position: fixed;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F2EDE4;
+    height: 100px;
+    z-index: 1;
+}
+nav .navbar .nav-list a{
+    text-decoration: none;
+    color: #222;
+    margin-right: 30px;
+    font-weight: 500;
+    position: relative;
+}
+nav .navbar .nav-list{
+    margin-right: 100px;
+}
+nav .navbar .nav-list a::after{
+    content: '';
+    position: absolute;
+    height: 2px;
+    width:0%;
+    background: #D49C9C;
+    bottom: -10px;
+    left:0;
+    transition: 0.4s;
+}
+nav .navbar .nav-list a:hover::after{
+    width: 100%;
+}
+
+.container { 
+    display: flex;
+}
+.container .text{
+    width:50%;
+    height: 100vh;
+    position: relative;
+}
+.container .text .cont {
+    position: absolute;
+    top: 50%;
+    left: -100%; 
+    transform: translateY(-50%);
+    transition: all 1s ease-out; 
+    animation: slideIn 1s forwards; 
+}
+
+.container .text .cont h1{
+    font-size: 70px;
+    font-weight: 1000;
+    margin-bottom: 20px;
+}
+.container .text .cont h1 span{
+    color: transparent;
+    -webkit-text-stroke: 2px #000;
+}
+
+.social a i{
+    font-size: 50px;
+    color: #222;
+    
+}
+
+
+.img img{
+    object-fit: cover;
+   margin-top: 100px;
+   margin-left: 100px;
+}
+/* نعرف keyframes للحركة */
+@keyframes slideIn {
+    from {
+        left: -100%; /* البداية خارج الشاشة */
+    }
+    to {
+        left: 15%; /* المكان النهائي */
+    }
+}
+
+.about{
+    margin-top: 150px;
+    justify-content: center;
+    
+}
+.about-container{
+    width:50%;
+    margin-left: 100px;
+    position: relative;
+    background-color: rgba(94, 66, 66, 0.6); 
+    border-radius: 20px;
+    padding: 30px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    
+}
+.about-container h2{
+    font-weight: bold;
+    margin-bottom: 50px;
+    margin-left: 70px;
+    color: #fff;
+    
+}
+.about-container p{
+    max-width: 600px; 
+  margin: 0 auto;   
+  text-align: justify;
+  line-height: 1.8;  
+  font-size: 18px; 
+  color: #fff;
+}
+.about-container h2 span{
+    color:#D49C9C;
+}
+.about-img img{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 30%;
+    
+}
+
+.skills-container{
+    margin-top: 200px;
+}
+.skills-container h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+    font-weight: bold;
+    color:#000;
+}
+.front-end,
+.uxui{
+    width:40%;
+    margin-left: 100px;
+    position: relative;
+    background-color: rgba(94, 66, 66, 0.6); 
+    border-radius: 20px;
+    padding: 30px 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    transition: transform 0.3s ease, text-shadow 0.3s ease, color 0.3s ease;
+}
+.front-end:hover,
+.uxui:hover{
+    background-color: #D49C9C; /* يتغير اللون عند الهوفر (اختياري) */
+    text-shadow: 0 0 10px #D49C9C,
+                 0 0 20px #D49C9C,
+                 0 0 30px #D49C9C;
+    color: #fff;
+    transform: scale(1.02); /* تكبير الأيقونة */
+}
+.front-end i,
+.uxui i{
+    color: #fff;
+    text-align: center;
+    display: block;
+    font-size: 60px;
+    margin-bottom: 20px;
+    
+}
+.front-end h3,p,
+.uxui h3,p{
+    text-align: center;
+    display: block;
+   
+}
+
+.portfolio-container{
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+.tab-content a img{
+    height: 250px;
+    width: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, text-shadow 0.3s ease, color 0.3s ease;
+}
+.tab-content a img:hover{
+    transform: scale(1.02);
+}
+
+.tabs {
+    display: flex;
+    border-radius: 25px;
+    background-color: #f2f0f9;
+    width: fit-content;
+    padding: 5px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;  
+  }
+
+  .tab {
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    color:#000;
+    transition: 0.3s;
+  }
+
+  .tab.active {
+    background-color:#D49C9C;
+    color: #fff;
+  }
+
+  .tab-content {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 10px;
+  }
+
+  .tab-content.active {
+    display: block;
+  }
+
+
+  
